@@ -1,0 +1,66 @@
+MIN VIEW — TERMS AND CONDITIONS (END USER LICENSE AGREEMENT)
+Version 1.1 · Effective December 1, 2026
+Owner: Australo · Night of Souls Estudio (Chile)
+(English translation. If the translations differ, the Spanish version prevails.)
+
+By installing, copying or using Min View (the "Software") you accept these Terms. If you do
+not agree, do not install or use the Software.
+
+1. WHAT MIN VIEW IS
+   Min View is a live screen magnifier: it copies, in real time, an area of your own screen
+   (text, a chat, subtitles, a game's minimap, etc.) or the area around the mouse, and shows
+   it enlarged in another window or monitor, with optional contrast, color and sharpness
+   filters, like screen-capture or streaming software. It is a general-purpose visual aid,
+   NOT a medical device, and does not replace professional eye care. It
+   does NOT read or modify game memory, inject code, automate actions, reveal hidden
+   information, or connect to the internet.
+
+2. LICENSE
+   You get a free, personal, non-exclusive, non-transferable, revocable license to install and
+   use the Software on your own computers for personal, non-commercial purposes. You may not
+   sell, rent, sublicense or distribute it for profit, remove authorship notices, or present
+   modified versions as official. You may share the original, unmodified installer for free.
+
+3. INTELLECTUAL PROPERTY
+   The Software, its code, name, raccoon character, icons, sounds and the "Night of Souls
+   Estudio" brand belong to Australo and are protected by Chilean Law No. 17,336 and
+   international treaties. All rights not expressly granted are reserved.
+
+4. THIRD-PARTY GAMES — YOUR RESPONSIBILITY
+   Min View is not affiliated with, sponsored or endorsed by Riot Games, Valve, Epic Games or
+   any other game developer or publisher. Game names (e.g. League of Legends) are used only to
+   indicate compatibility and are trademarks of their owners. Each game has its own terms and
+   third-party software policies, which may change at any time. YOU ALONE are responsible for
+   checking and following them, especially in ranked games and tournaments. The Owner is not
+   liable for warnings, suspensions, bans, loss of rank or rewards, or any other penalty a game
+   or platform applies to your account. If a game says software like Min View is not allowed,
+   you must stop using it with that game.
+
+5. NO WARRANTY
+   The Software is provided "AS IS" and "AS AVAILABLE", free of charge, without warranties of
+   any kind, express or implied, including uninterrupted or error-free operation, compatibility
+   with any game, hardware or Windows version, or fitness for a particular purpose.
+
+6. LIMITATION OF LIABILITY
+   To the maximum extent permitted by law, the Owner is not liable for any direct, indirect,
+   incidental, special or consequential damages, including loss of data, hardware failure, loss
+   of accounts or virtual items, lost profits or emotional distress, arising from the use of or
+   inability to use the Software. Nothing in these Terms limits non-waivable rights you have
+   under applicable law, including consumer protection law.
+
+7. INDEMNITY
+   You agree to hold the Owner harmless from third-party claims arising from your use of the
+   Software in breach of these Terms, the law, or a game's or platform's rules.
+
+8. PRIVACY
+   Min View does not collect, send or sell personal data. See the Privacy Policy.
+
+9. UPDATES AND TERMINATION
+   We may update the Software or these Terms; new Terms will be shown for acceptance. This
+   license ends automatically if you breach these Terms; you must then uninstall the Software.
+
+10. GOVERNING LAW
+    These Terms are governed by the laws of the Republic of Chile, without prejudice to any
+    mandatory consumer rights in your country of residence.
+
+© 2026 Australo · Night of Souls Estudio. All rights reserved.

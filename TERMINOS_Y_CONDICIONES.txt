@@ -1,0 +1,89 @@
+MIN VIEW — TÉRMINOS Y CONDICIONES DE USO (LICENCIA DE USUARIO FINAL)
+Versión 1.1 · Vigente desde el 1 de diciembre de 2026
+Titular: Australo · Night of Souls Estudio (Chile)
+
+Al instalar, copiar o usar Min View ("el Programa") aceptas estos Términos. Si no estás de
+acuerdo, no instales ni uses el Programa.
+
+1. QUÉ ES MIN VIEW
+   Min View es una lupa de pantalla en vivo: copia en tiempo real una zona de tu propia
+   pantalla (un texto, un chat, subtítulos, el minimapa de un videojuego, etc.), o la zona
+   alrededor del mouse, y la muestra agrandada en otra ventana o monitor, con filtros
+   opcionales de contraste, color y nitidez. Funciona igual que un programa de captura de
+   pantalla o de transmisión: solo lee la imagen que ya ves en tu monitor. NO lee ni modifica la memoria de ningún juego, NO inyecta código, NO
+   automatiza acciones, NO muestra información oculta y NO se conecta a internet.
+
+2. LICENCIA
+   2.1 Te otorgamos una licencia gratuita, personal, no exclusiva, intransferible y revocable
+       para instalar y usar el Programa en tus propios equipos, con fines personales y no
+       comerciales.
+   2.2 No puedes: (a) vender, alquilar, sublicenciar o distribuir el Programa con fines de
+       lucro; (b) quitar o alterar los avisos de autoría; (c) distribuir versiones modificadas
+       haciéndolas pasar por oficiales; (d) usar el Programa para infringir la ley o los
+       derechos de terceros.
+   2.3 Puedes compartir el instalador original sin modificar, de forma gratuita.
+
+3. PROPIEDAD INTELECTUAL
+   El Programa, su código, su nombre, el personaje del mapache, los iconos, sonidos y la marca
+   "Night of Souls Estudio" son de Australo, protegidos por la Ley N° 17.336 sobre Propiedad
+   Intelectual y los tratados internacionales. Todos los derechos no otorgados expresamente
+   quedan reservados.
+
+4. JUEGOS DE TERCEROS — TU RESPONSABILIDAD
+   4.1 Min View no está afiliado, patrocinado ni aprobado por Riot Games, Valve, Epic Games ni
+       ningún otro desarrollador o distribuidor de videojuegos.
+       Min View es una ayuda visual de uso general, pero NO es un dispositivo médico ni
+       reemplaza la atención de un profesional de la salud visual. Los nombres de juegos que
+       aparecen en el Programa (por ejemplo, League of Legends) se usan solo para indicar
+       compatibilidad y son marcas de sus respectivos dueños.
+   4.2 Cada juego tiene sus propios términos de servicio y políticas sobre programas de
+       terceros, y estas pueden cambiar en cualquier momento. ERES EL ÚNICO RESPONSABLE de
+       revisar y cumplir esas reglas antes de usar Min View con un juego, especialmente en
+       partidas clasificatorias, torneos o competencias.
+   4.3 No garantizamos que el uso del Programa sea aceptado por ningún juego. El Titular no
+       responde por advertencias, suspensiones, bloqueos de cuenta, pérdida de rangos,
+       recompensas u otras sanciones que un juego o plataforma aplique a tu cuenta.
+   4.4 Si un juego o su desarrollador indica que un programa como Min View no está
+       permitido, debes dejar de usarlo con ese juego.
+
+5. SIN GARANTÍAS
+   El Programa se entrega "TAL CUAL" y "SEGÚN DISPONIBILIDAD", sin garantías de ningún tipo,
+   expresas o implícitas, incluidas las de funcionamiento ininterrumpido, ausencia de errores,
+   compatibilidad con un juego, hardware o versión de Windows, o idoneidad para un fin
+   determinado. Se entrega de forma gratuita y sin servicio de soporte obligatorio.
+
+6. LIMITACIÓN DE RESPONSABILIDAD
+   En la máxima medida permitida por la ley, el Titular no será responsable por daños
+   directos, indirectos, incidentales, especiales o consecuentes, incluyendo pérdida de datos,
+   fallas del equipo, pérdida de cuentas o de bienes virtuales, lucro cesante o daño moral,
+   que se deriven del uso o de la imposibilidad de usar el Programa. Nada en estos Términos
+   limita los derechos irrenunciables que te otorgue la ley aplicable, incluida, cuando
+   corresponda, la Ley N° 19.496 sobre Protección de los Derechos de los Consumidores.
+
+7. INDEMNIDAD
+   Aceptas mantener indemne al Titular frente a reclamos de terceros que se originen en tu uso
+   del Programa en infracción de estos Términos, de la ley o de las reglas de un juego o
+   plataforma.
+
+8. PRIVACIDAD
+   Min View no recopila, envía ni vende datos personales. Los detalles están en la "Política
+   de privacidad" que acompaña al Programa.
+
+9. ACTUALIZACIONES Y TÉRMINO
+   9.1 Podemos actualizar el Programa o estos Términos. La versión vigente acompaña a cada
+       versión del Programa; si una versión nueva trae Términos nuevos, se te pedirá
+       aceptarlos de nuevo.
+   9.2 Esta licencia termina automáticamente si incumples estos Términos. Al terminar, debes
+       desinstalar el Programa. Puedes terminarla tú en cualquier momento desinstalándolo.
+
+10. LEY APLICABLE Y TRIBUNALES
+    Estos Términos se rigen por las leyes de la República de Chile. Cualquier controversia se
+    someterá a los tribunales ordinarios de justicia competentes de Chile, sin perjuicio de
+    los derechos que la ley te otorgue como consumidor para demandar en tu domicilio.
+
+11. VARIOS
+    Si alguna cláusula fuese declarada inválida, las demás seguirán vigentes. Que el Titular
+    no ejerza un derecho no implica renunciar a él. En caso de diferencias entre las
+    traducciones, prevalece la versión en español.
+
+© 2026 Australo · Night of Souls Estudio. Todos los derechos reservados.

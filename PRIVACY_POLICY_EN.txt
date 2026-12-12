@@ -1,0 +1,26 @@
+MIN VIEW — PRIVACY POLICY
+Version 1.1 · Effective December 1, 2026 · Controller: Australo · Night of Souls Estudio (Chile)
+(English translation. If the translations differ, the Spanish version prevails.)
+
+IN SHORT: Min View does not collect, send or sell any of your data. Everything stays on your PC.
+
+1. Screen: Min View captures only the screen area you choose (or, in "follows the mouse" mode,
+   the area around the pointer, reading the mouse position without storing it) and shows it
+   in another window.
+   Images are processed in memory and discarded immediately — never saved, recorded or sent.
+2. Stored on your PC: %APPDATA%\Min View\config.json (your settings: monitors, area,
+   language, sound, last game used, terms accepted); an auto-start entry in your user registry
+   (HKCU\...\Run\Min View) only if you enable "last game" mode; the program files, shortcuts and
+   the Windows "Installed apps" entry. Everything except config.json is removed on uninstall.
+3. Running programs: in "last game" mode, Min View checks the NAMES of running programs every
+   few seconds (e.g. "League of Legends.exe") to detect your match. It does not read them,
+   store the list, or send it anywhere.
+4. Internet: Min View never connects to the internet — no ads, analytics, trackers, accounts or
+   automatic updates.
+5. Children: no data is collected, so no children's data is processed.
+6. Your rights: we hold no data about you. You may still contact us through the channel
+   published where you downloaded Min View (Chilean Law No. 19,628 as amended, incl. Law 21,719).
+7. Changes: if a future version changes any of this, this Policy will be updated and shown for
+   acceptance before you use that version.
+
+© 2026 Australo · Night of Souls Estudio

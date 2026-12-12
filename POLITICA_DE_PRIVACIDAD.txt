@@ -1,0 +1,45 @@
+MIN VIEW — POLÍTICA DE PRIVACIDAD
+Versión 1.1 · Vigente desde el 1 de diciembre de 2026
+Responsable: Australo · Night of Souls Estudio (Chile)
+
+EN RESUMEN: Min View no recopila, no envía y no vende ningún dato tuyo. Todo queda en tu PC.
+
+1. QUÉ HACE CON TU PANTALLA
+   Min View captura en tiempo real solo la zona de la pantalla que eliges y la muestra en otra
+   ventana (o, en modo "lupa que sigue al mouse", la zona alrededor del puntero; para eso lee
+   la posición del mouse en ese momento, sin guardarla). Las imágenes se procesan en la memoria de tu PC y se descartan al instante: no se
+   guardan en disco, no se graban y no se envían a ningún lugar.
+
+2. QUÉ GUARDA EN TU PC
+   - Un archivo de configuración en %APPDATA%\Min View\config.json con tus preferencias:
+     monitores elegidos, zona marcada, idioma, sonido, último juego usado y si aceptaste los
+     Términos.
+   - Si activas "Abrir solo cuando inicie mi último juego", una entrada de inicio automático
+     en el registro de Windows de tu usuario (HKCU\...\Run\Min View).
+   - Al instalar: los archivos del programa, los accesos directos y la entrada en
+     "Aplicaciones instaladas" de Windows.
+   Todo se elimina al desinstalar, salvo config.json, que puedes borrar a mano si quieres.
+
+3. QUÉ REVISA EN TU PC
+   Para el modo "último juego", Min View revisa cada pocos segundos los NOMBRES de los
+   programas abiertos (por ejemplo "League of Legends.exe"), para saber si empezó tu partida.
+   No lee el contenido de esos programas, no guarda la lista y no la envía a nadie.
+
+4. INTERNET
+   Min View no se conecta a internet: no tiene publicidad, analíticas, rastreadores, cuentas
+   ni actualizaciones automáticas.
+
+5. MENORES DE EDAD
+   Como Min View no recopila datos, no trata datos de menores de edad.
+
+6. TUS DERECHOS
+   No tenemos datos tuyos que consultar, corregir o borrar. De todos modos, conforme a la
+   legislación chilena de protección de datos personales (Ley N° 19.628 y sus modificaciones,
+   incluida la Ley N° 21.719), puedes hacernos cualquier consulta a través del canal de
+   contacto publicado donde descargaste Min View.
+
+7. CAMBIOS
+   Si una versión futura cambiara algo de esto (por ejemplo, si agregara funciones en línea),
+   se actualizará esta Política y se te pedirá aceptarla antes de usar esa versión.
+
+© 2026 Australo · Night of Souls Estudio
