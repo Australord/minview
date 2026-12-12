@@ -54,7 +54,7 @@ a{color:#6ee7b7}a:hover{color:#a7f3d0}
 </div>
 </div>
 </section>
-<section id="capturas" style="max-width:1120px;margin:0 auto;padding:56px 32px;display:flex;flex-direction:column;gap:24px">
+<section id="capturas" style="display:none !important;max-width:1120px;margin:0 auto;padding:56px 32px;display:flex;flex-direction:column;gap:24px">
 <h2 style="margin:0;font-family:'Press Start 2P','Pixelify Sans','DotGothic16',monospace;font-size:22px;line-height:1.5"><span data-i18n="shTitle">Min View en acción</span></h2>
 <p style="margin:0;font-size:17px;line-height:1.6;color:#b4b2c8"><span data-i18n="shIntro">Así se ve funcionando. Haz clic en una captura para verla en grande.</span></p>
 <figure class="shot" data-idx="0" style="margin:0;display:flex;flex-wrap:wrap;gap:28px;align-items:center"><img src="captura-minview.jpg" data-i18n-alt="shAlt" style="flex:0 1 520px;max-width:100%;height:auto;border:2px solid #2b2d3a;box-shadow:10px 10px 0 #0b0b10"><figcaption style="flex:1 1 280px;font-size:19px;line-height:1.6;color:#ecebf2"><span data-i18n="shMain">Todo en una sola ventana: elige la pantalla, el perfil, el modo, el zoom y el filtro, y presiona Mostrar.</span></figcaption></figure>
@@ -131,10 +131,11 @@ apply(detect());
 const shots=[...document.querySelectorAll('.shot')];let cur=0;
 const lb=document.createElement('div');lb.id='lb';lb.setAttribute('role','dialog');lb.setAttribute('aria-modal','true');
 lb.innerHTML='<button class="close" aria-label="Cerrar">✕</button><button class="prev" aria-label="Anterior">‹</button><div class="stage"></div><button class="next" aria-label="Siguiente">›</button>';
-document.body.appendChild(lb);const stage=lb.querySelector('.stage');
+document.body.appendChild(lb);if(shots.length<2){lb.querySelector('.prev').style.display='none';lb.querySelector('.next').style.display='none'}const stage=lb.querySelector('.stage');
 function show(i){cur=(i+shots.length)%shots.length;stage.innerHTML='';const f=shots[cur];stage.appendChild(f.children[0].cloneNode(true));const c=f.querySelector('figcaption');if(c){const p=document.createElement('p');p.style.cssText='margin:0;color:#ecebf2;font-size:17px;text-align:center';p.textContent=c.textContent;stage.appendChild(p)}lb.classList.add('open')}
 shots.forEach((f,i)=>{f.tabIndex=0;f.setAttribute('role','button');f.addEventListener('click',()=>show(i));f.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();show(i)}})});
 lb.querySelector('.close').onclick=()=>lb.classList.remove('open');lb.querySelector('.prev').onclick=()=>show(cur-1);lb.querySelector('.next').onclick=()=>show(cur+1);
+document.querySelectorAll('a[href="#capturas"]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();show(0)}));
 lb.addEventListener('click',e=>{if(e.target===lb)lb.classList.remove('open')});
 document.addEventListener('keydown',e=>{if(!lb.classList.contains('open'))return;if(e.key==='Escape')lb.classList.remove('open');if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1)});</script>
 </body>
