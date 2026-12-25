@@ -25,7 +25,7 @@ acuerdo, no instales ni uses el Programa.
        haciéndolas pasar por oficiales; (d) usar el Programa para infringir la ley o los
        derechos de terceros.
    2.3 Si usas la transmisión al celular, tú decides en qué red la activas y con quién compartes
-       el código. Úsala solo en redes de confianza.
+       la contraseña. Úsala solo en redes de confianza.
    2.4 Puedes compartir el instalador original sin modificar, de forma gratuita.
 
 3. PROPIEDAD INTELECTUAL

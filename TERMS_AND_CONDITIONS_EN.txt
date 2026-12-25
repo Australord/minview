@@ -22,7 +22,7 @@ not agree, do not install or use the Software.
    use the Software on your own computers for personal, non-commercial purposes. You may not
    sell, rent, sublicense or distribute it for profit, remove authorship notices, or present
    modified versions as official. You may share the original, unmodified installer for free.
-   If you use phone streaming, you choose the network and who gets the code; use it only on
+   If you use phone streaming, you choose the network and who gets the password; use it only on
    networks you trust.
 
 3. INTELLECTUAL PROPERTY

@@ -15,7 +15,8 @@ y, si activas la transmisión al celular, dentro de tu propia red local.
 2. QUÉ GUARDA EN TU PC
    - Un archivo de configuración en %APPDATA%\Min View\config.json con tus preferencias:
      monitores elegidos, zona marcada, idioma, sonido, último juego usado y si aceptaste los
-     Términos. Si usas la transmisión al celular, también el código de conexión.
+     Términos. Si usas la transmisión al celular, también la contraseña de
+     conexión.
    - Si activas "Abrir solo cuando inicie mi último juego", una entrada de inicio automático
      en el registro de Windows de tu usuario (HKCU\...\Run\Min View).
    - Al instalar: los archivos del programa, los accesos directos y la entrada en
@@ -29,17 +30,17 @@ y, si activas la transmisión al celular, dentro de tu propia red local.
 
 4. TRANSMISIÓN AL CELULAR (OPCIONAL, APAGADA AL INSTALAR)
    - Si la activas, Min View envía la imagen de la zona elegida desde tu PC directamente a los
-     celulares que se conecten con tu código, por tu red local. No pasa por ningún servidor
+     celulares que se conecten con tu contraseña, por tu red local. No pasa por ningún servidor
      nuestro ni de terceros, y Min View solo acepta equipos de la red local.
    - También puede ir por el cable USB. Para eso usa la función "Compartir por USB" de tu
      teléfono, que además puede darle al PC el internet del teléfono: revisa tus datos móviles.
      Si presionas "Usar siempre el internet del PC", Windows deja esa conexión en último lugar.
-   - La imagen y el código viajan por tu red local SIN CIFRAR. Úsala en redes de confianza,
+   - La imagen y la contraseña viajan por tu red local SIN CIFRAR. Úsala en redes de confianza,
      como la de tu casa, y no en redes Wi-Fi públicas.
    - Mientras está encendida, el PC avisa en la red local que hay un Min View disponible, con
-     el nombre de tu PC y sin el código, para que la app lo encuentre.
+     el nombre de tu PC y sin la contraseña, para que la app lo encuentre.
    - El celular solo puede ver: no controla tu PC. La app para Android guarda en el teléfono
-     la dirección y el nombre del PC y el código; no pide acceso a cámara, micrófono,
+     la dirección y el nombre del PC y la contraseña; no pide acceso a cámara, micrófono,
      ubicación, contactos ni archivos.
    - Al instalar puedes elegir que se agregue una regla al Firewall de Windows que permite
      estas conexiones solo desde la red local. Se elimina al desinstalar.
