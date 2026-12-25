@@ -1,5 +1,5 @@
 MIN VIEW — TERMS AND CONDITIONS (END USER LICENSE AGREEMENT)
-Version 1.1 · Effective December 1, 2026
+Version 1.3 · Effective December 25, 2026
 Owner: Australo · Night of Souls Estudio (Chile)
 (English translation. If the translations differ, the Spanish version prevails.)
 
@@ -13,13 +13,17 @@ not agree, do not install or use the Software.
    filters, like screen-capture or streaming software. It is a general-purpose visual aid,
    NOT a medical device, and does not replace professional eye care. It
    does NOT read or modify game memory, inject code, automate actions, reveal hidden
-   information, or connect to the internet.
+   information, or connect to the internet. If you turn it on, it can also show that same image
+   on your phone over your local network (Wi-Fi) or a USB cable, using the Min View app for Android or the
+   phone's browser. The Android app is part of the Software and is covered by these Terms.
 
 2. LICENSE
    You get a free, personal, non-exclusive, non-transferable, revocable license to install and
    use the Software on your own computers for personal, non-commercial purposes. You may not
    sell, rent, sublicense or distribute it for profit, remove authorship notices, or present
    modified versions as official. You may share the original, unmodified installer for free.
+   If you use phone streaming, you choose the network and who gets the code; use it only on
+   networks you trust.
 
 3. INTELLECTUAL PROPERTY
    The Software, its code, name, raccoon character, icons, sounds and the "Night of Souls
