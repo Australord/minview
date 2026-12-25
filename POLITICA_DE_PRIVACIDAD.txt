@@ -1,19 +1,22 @@
 MIN VIEW — POLÍTICA DE PRIVACIDAD
-Versión 1.1 · Vigente desde el 1 de diciembre de 2026
+Versión 1.3 · Vigente desde el 25 de diciembre de 2026
 Responsable: Australo · Night of Souls Estudio (Chile)
 
-EN RESUMEN: Min View no recopila, no envía y no vende ningún dato tuyo. Todo queda en tu PC.
+EN RESUMEN: Min View no recopila, no envía y no vende ningún dato tuyo. Todo queda en tu PC
+y, si activas la transmisión al celular, dentro de tu propia red local.
 
 1. QUÉ HACE CON TU PANTALLA
    Min View captura en tiempo real solo la zona de la pantalla que eliges y la muestra en otra
    ventana (o, en modo "lupa que sigue al mouse", la zona alrededor del puntero; para eso lee
    la posición del mouse en ese momento, sin guardarla). Las imágenes se procesan en la memoria de tu PC y se descartan al instante: no se
-   guardan en disco, no se graban y no se envían a ningún lugar.
+   guardan en disco ni se graban. No salen de tu PC, salvo que actives la transmisión a tu
+   celular (punto 4).
 
 2. QUÉ GUARDA EN TU PC
    - Un archivo de configuración en %APPDATA%\Min View\config.json con tus preferencias:
      monitores elegidos, zona marcada, idioma, sonido, último juego usado y si aceptaste los
-     Términos.
+     Términos. Si usas la transmisión al celular, también la contraseña de
+     conexión.
    - Si activas "Abrir solo cuando inicie mi último juego", una entrada de inicio automático
      en el registro de Windows de tu usuario (HKCU\...\Run\Min View).
    - Al instalar: los archivos del programa, los accesos directos y la entrada en
@@ -25,20 +28,37 @@ EN RESUMEN: Min View no recopila, no envía y no vende ningún dato tuyo. Todo q
    programas abiertos (por ejemplo "League of Legends.exe"), para saber si empezó tu partida.
    No lee el contenido de esos programas, no guarda la lista y no la envía a nadie.
 
-4. INTERNET
+4. TRANSMISIÓN AL CELULAR (OPCIONAL, APAGADA AL INSTALAR)
+   - Si la activas, Min View envía la imagen de la zona elegida desde tu PC directamente a los
+     celulares que se conecten con tu contraseña, por tu red local. No pasa por ningún servidor
+     nuestro ni de terceros, y Min View solo acepta equipos de la red local.
+   - También puede ir por el cable USB. Para eso usa la función "Compartir por USB" de tu
+     teléfono, que además puede darle al PC el internet del teléfono: revisa tus datos móviles.
+     Si presionas "Usar siempre el internet del PC", Windows deja esa conexión en último lugar.
+   - La imagen y la contraseña viajan por tu red local SIN CIFRAR. Úsala en redes de confianza,
+     como la de tu casa, y no en redes Wi-Fi públicas.
+   - Mientras está encendida, el PC avisa en la red local que hay un Min View disponible, con
+     el nombre de tu PC y sin la contraseña, para que la app lo encuentre.
+   - El celular solo puede ver: no controla tu PC. La app para Android guarda en el teléfono
+     la dirección y el nombre del PC y la contraseña; no pide acceso a cámara, micrófono,
+     ubicación, contactos ni archivos.
+   - Al instalar puedes elegir que se agregue una regla al Firewall de Windows que permite
+     estas conexiones solo desde la red local. Se elimina al desinstalar.
+
+5. INTERNET
    Min View no se conecta a internet: no tiene publicidad, analíticas, rastreadores, cuentas
    ni actualizaciones automáticas.
 
-5. MENORES DE EDAD
+6. MENORES DE EDAD
    Como Min View no recopila datos, no trata datos de menores de edad.
 
-6. TUS DERECHOS
+7. TUS DERECHOS
    No tenemos datos tuyos que consultar, corregir o borrar. De todos modos, conforme a la
    legislación chilena de protección de datos personales (Ley N° 19.628 y sus modificaciones,
    incluida la Ley N° 21.719), puedes hacernos cualquier consulta a través del canal de
    contacto publicado donde descargaste Min View.
 
-7. CAMBIOS
+8. CAMBIOS
    Si una versión futura cambiara algo de esto (por ejemplo, si agregara funciones en línea),
    se actualizará esta Política y se te pedirá aceptarla antes de usar esa versión.
 

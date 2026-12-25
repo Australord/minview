@@ -1,26 +1,41 @@
 MIN VIEW — PRIVACY POLICY
-Version 1.1 · Effective December 1, 2026 · Controller: Australo · Night of Souls Estudio (Chile)
+Version 1.3 · Effective December 25, 2026 · Controller: Australo · Night of Souls Estudio (Chile)
 (English translation. If the translations differ, the Spanish version prevails.)
 
-IN SHORT: Min View does not collect, send or sell any of your data. Everything stays on your PC.
+IN SHORT: Min View does not collect, send or sell any of your data. Everything stays on your PC
+and, if you turn on phone streaming, inside your own local network.
 
 1. Screen: Min View captures only the screen area you choose (or, in "follows the mouse" mode,
    the area around the pointer, reading the mouse position without storing it) and shows it
    in another window.
-   Images are processed in memory and discarded immediately — never saved, recorded or sent.
+   Images are processed in memory and discarded immediately — never saved or recorded. They
+   do not leave your PC unless you turn on phone streaming (section 4).
 2. Stored on your PC: %APPDATA%\Min View\config.json (your settings: monitors, area,
-   language, sound, last game used, terms accepted); an auto-start entry in your user registry
+   language, sound, last game used, terms accepted, phone connection password); an auto-start entry in your user registry
    (HKCU\...\Run\Min View) only if you enable "last game" mode; the program files, shortcuts and
    the Windows "Installed apps" entry. Everything except config.json is removed on uninstall.
 3. Running programs: in "last game" mode, Min View checks the NAMES of running programs every
    few seconds (e.g. "League of Legends.exe") to detect your match. It does not read them,
    store the list, or send it anywhere.
-4. Internet: Min View never connects to the internet — no ads, analytics, trackers, accounts or
+4. Phone streaming (optional, off when installed): Min View sends the image of the chosen area
+   from your PC directly to phones that connect with your password, over your local network. It
+   passes through no server of ours or of third parties, and only local network devices are
+   accepted. It can also use a USB cable through
+   your phone's "USB tethering", which may also give the PC the phone's internet: check your
+   mobile data. "Always use the PC's own internet" makes Windows use that connection last.
+   The image and the password travel over the local network UNENCRYPTED: use trusted
+   networks such as your home, not public Wi-Fi. While it is on, the PC announces on the local
+   network that a Min View is available (PC name, never the password) so the app can find it. The
+   phone can only watch; it cannot control the PC. The Android app stores the PC's address and
+   name and the password on the phone, and requests no camera, microphone, location, contacts or
+   file access. The installer can add a Windows Firewall rule, local network only, that is
+   removed on uninstall.
+5. Internet: Min View never connects to the internet — no ads, analytics, trackers, accounts or
    automatic updates.
-5. Children: no data is collected, so no children's data is processed.
-6. Your rights: we hold no data about you. You may still contact us through the channel
+6. Children: no data is collected, so no children's data is processed.
+7. Your rights: we hold no data about you. You may still contact us through the channel
    published where you downloaded Min View (Chilean Law No. 19,628 as amended, incl. Law 21,719).
-7. Changes: if a future version changes any of this, this Policy will be updated and shown for
+8. Changes: if a future version changes any of this, this Policy will be updated and shown for
    acceptance before you use that version.
 
 © 2026 Australo · Night of Souls Estudio

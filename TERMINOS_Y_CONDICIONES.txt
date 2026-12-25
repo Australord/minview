@@ -1,5 +1,5 @@
 MIN VIEW — TÉRMINOS Y CONDICIONES DE USO (LICENCIA DE USUARIO FINAL)
-Versión 1.1 · Vigente desde el 1 de diciembre de 2026
+Versión 1.3 · Vigente desde el 25 de diciembre de 2026
 Titular: Australo · Night of Souls Estudio (Chile)
 
 Al instalar, copiar o usar Min View ("el Programa") aceptas estos Términos. Si no estás de
@@ -12,6 +12,9 @@ acuerdo, no instales ni uses el Programa.
    opcionales de contraste, color y nitidez. Funciona igual que un programa de captura de
    pantalla o de transmisión: solo lee la imagen que ya ves en tu monitor. NO lee ni modifica la memoria de ningún juego, NO inyecta código, NO
    automatiza acciones, NO muestra información oculta y NO se conecta a internet.
+   Si tú lo activas, también puede mostrar esa misma imagen en tu celular a través de tu red
+   local (Wi-Fi) o del cable USB, con la app de Min View para Android o con el navegador del celular. La app
+   para Android es parte del Programa y se rige por estos mismos Términos.
 
 2. LICENCIA
    2.1 Te otorgamos una licencia gratuita, personal, no exclusiva, intransferible y revocable
@@ -21,7 +24,9 @@ acuerdo, no instales ni uses el Programa.
        lucro; (b) quitar o alterar los avisos de autoría; (c) distribuir versiones modificadas
        haciéndolas pasar por oficiales; (d) usar el Programa para infringir la ley o los
        derechos de terceros.
-   2.3 Puedes compartir el instalador original sin modificar, de forma gratuita.
+   2.3 Si usas la transmisión al celular, tú decides en qué red la activas y con quién compartes
+       la contraseña. Úsala solo en redes de confianza.
+   2.4 Puedes compartir el instalador original sin modificar, de forma gratuita.
 
 3. PROPIEDAD INTELECTUAL
    El Programa, su código, su nombre, el personaje del mapache, los iconos, sonidos y la marca
